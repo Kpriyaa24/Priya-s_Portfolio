@@ -1,0 +1,112 @@
+#about{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    overflow-x: hidden;
+    /* background-color: black; */
+    flex-direction: column; 
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    
+}
+#aboutHeading{
+    font-size: 4vmax;
+    background: linear-gradient(to right, rgb(178, 40, 40),rgb(215, 200, 200));
+    background-clip: text;
+    color: transparent;
+    text-align: center;
+    position: relative;
+}
+#aboutHeading::after{
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 4px;
+    background: rgb(78, 121, 126);
+    left: 50%;
+    bottom: 1px;
+    transform: translateX(-50%);
+    border-radius: 10px;
+}
+.aboutContainer{
+    width: 100%;
+    display: flex;
+}
+
+.leftabout{
+    width: 50%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    
+}
+.circle-line{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.circle{
+    width: 60px;
+    height: 60px;
+    border-radius: 50px;
+    background-color: rgb(70, 171, 180);
+    box-shadow: 2px 2px 20px rgb(70, 171, 180);
+}
+.line{
+    width: 2px;
+    height: 130px;
+    background-color: aliceblue;
+}
+.aboutdetails{
+    display: flex;
+    gap: 40px;
+    flex-direction: column;
+
+}
+.aboutdetails ul{
+    list-style: none;
+}
+.aboutdetails h1{
+    background: linear-gradient(to right, rgb(147, 24, 77),rgb(215, 200, 200));
+    background-clip: text;
+    color: transparent;
+}
+.aboutdetails li{
+    color: white;
+
+}
+.aboutdetails span{
+    color: rgb(56, 160, 173);
+}
+.rightabout{
+    width: 50%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+}
+@media (max-width: 750px) {
+    .aboutContainer{
+        flex-direction: column;
+    }
+    #about{
+        flex-direction: column;
+        /* align-items: center; */
+    }
+    .leftabout{
+        width: 100%;
+        min-height: auto;
+        padding: 10%;
+    }
+    .rightabout{
+        width: 100%;
+        min-height: auto;
+        padding: 10%;
+    }
+}
